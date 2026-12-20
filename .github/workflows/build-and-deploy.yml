@@ -41,6 +41,8 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: 'dist'
+          # Preserve Apple's .well-known directory in the Pages artifact.
+          include-hidden-files: true
       - name: Configure Pages
         uses: actions/configure-pages@v6
       - name: Deploy to GitHub Pages
